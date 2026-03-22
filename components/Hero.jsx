@@ -20,28 +20,28 @@ const Hero = () => {
       ></div>
 
       {/* Content Area */}
-      <div className={`relative z-10 text-center px-6 max-w-5xl transition-all duration-1000 transform ${mounted ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`}>
+      <div className={`relative z-10 text-center px-4 sm:px-6 max-w-5xl mt-20 sm:mt-24 md:mt-0 transition-all duration-1000 transform ${mounted ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`}>
         
         {/* USP: Exclusive Curation [cite: 97, 98] */}
-        <p className="text-white/80 text-[10px] uppercase tracking-[0.7em] mb-8 font-medium">
+        <p className="text-white/80 text-[8px] sm:text-[10px] uppercase tracking-[0.5em] sm:tracking-[0.7em] mb-4 sm:mb-8 font-medium">
           HOME FURNISHING - MULUND | THANE
         </p>
 
         {/* Headline [cite: 89, 162] */}
-        <h1 className="text-white text-5xl md:text-7xl font-bold mb-8 tracking-tight leading-[1.1]">
-          One stop solution for all <br /> furnishing and home décor needs
+        <h1 className="text-white text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-bold mb-6 sm:mb-8 tracking-tight leading-[1.1]">
+          One stop solution for all <br className="hidden sm:block" /> furnishing and home décor needs
         </h1>
 
         {/* Specialization List [cite: 90, 112] */}
-        <p className="text-white/90 text-sm md:text-base mb-12 max-w-2xl mx-auto font-light leading-relaxed tracking-wide uppercase italic">
+        <p className="text-white/90 text-xs sm:text-sm md:text-base mb-8 sm:mb-12 max-w-xl sm:max-w-2xl mx-auto font-light leading-relaxed tracking-wide uppercase italic">
           We specialize in bed-covers, cushions, premium designer curtains, designer rugs, roller blinds, curtains hangers, wall arts, and headboards.
         </p>
 
-        <div className="flex flex-col sm:flex-row gap-5 justify-center items-center">
-          <Link href="/contact" className="bg-white text-black px-12 py-4 text-[10px] uppercase tracking-[0.3em] font-bold hover:bg-neutral-200 transition-colors w-full sm:w-auto text-center">
+        <div className="flex flex-col sm:flex-row gap-4 sm:gap-5 justify-center items-center">
+          <Link href="/contact" className="bg-white text-black px-8 sm:px-12 py-3 sm:py-4 text-[10px] uppercase tracking-[0.3em] font-bold hover:bg-neutral-200 transition-colors w-full sm:w-auto text-center">
             View Collections
           </Link>
-          <Link href="/about" className="border border-white/40 text-white px-12 py-4 text-[10px] uppercase tracking-[0.3em] font-bold hover:bg-white hover:text-black transition-all w-full sm:w-auto text-center">
+          <Link href="/about" className="border border-white/40 text-white px-8 sm:px-12 py-3 sm:py-4 text-[10px] uppercase tracking-[0.3em] font-bold hover:bg-white hover:text-black transition-all w-full sm:w-auto text-center">
             Client Projects
           </Link>
         </div>
