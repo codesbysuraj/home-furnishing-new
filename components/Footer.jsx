@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -25,19 +26,25 @@ const Footer = () => {
               {/* Social Links */}
               <div className="flex gap-4">
                 <a
-                  href="#"
+                  href="https://instagram.com/the.home.furnishing"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-white/60 hover:text-white transition-colors text-[10px] uppercase tracking-[0.3em] font-bold"
                 >
                   Instagram
                 </a>
                 <a
-                  href="#"
+                  href="https://facebook.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-white/60 hover:text-white transition-colors text-[10px] uppercase tracking-[0.3em] font-bold"
                 >
                   Facebook
                 </a>
                 <a
-                  href="#"
+                  href="https://wa.me/918850118315"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-white/60 hover:text-white transition-colors text-[10px] uppercase tracking-[0.3em] font-bold"
                 >
                   WhatsApp
@@ -49,24 +56,41 @@ const Footer = () => {
             <div>
               <h4 className="text-lg font-bold mb-6 tracking-tight">Services</h4>
               <ul className="space-y-3">
-                {[
-                  'Custom Curtains',
-                  'Bedding Solutions',
-                  'Headboards',
-                  'Area Rugs',
-                  'Cushions & Throws',
-                  'Home Accessories',
-                  'Interior Consultation'
-                ].map((service) => (
-                  <li key={service}>
-                    <a
-                      href="#"
-                      className="text-white/70 hover:text-white transition-colors text-[11px] uppercase tracking-[0.15em] font-light"
-                    >
-                      {service}
-                    </a>
-                  </li>
-                ))}
+                <li>
+                  <Link href="/contact" className="text-white/70 hover:text-white transition-colors text-[11px] uppercase tracking-[0.15em] font-light">
+                    Custom Curtains
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/contact" className="text-white/70 hover:text-white transition-colors text-[11px] uppercase tracking-[0.15em] font-light">
+                    Bedding Solutions
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/contact" className="text-white/70 hover:text-white transition-colors text-[11px] uppercase tracking-[0.15em] font-light">
+                    Headboards
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/contact" className="text-white/70 hover:text-white transition-colors text-[11px] uppercase tracking-[0.15em] font-light">
+                    Area Rugs
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/contact" className="text-white/70 hover:text-white transition-colors text-[11px] uppercase tracking-[0.15em] font-light">
+                    Cushions & Throws
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/contact" className="text-white/70 hover:text-white transition-colors text-[11px] uppercase tracking-[0.15em] font-light">
+                    Home Accessories
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/about" className="text-white/70 hover:text-white transition-colors text-[11px] uppercase tracking-[0.15em] font-light">
+                    Interior Consultation
+                  </Link>
+                </li>
               </ul>
             </div>
 
@@ -125,18 +149,18 @@ const Footer = () => {
 
               {/* Legal Links */}
               <div className="flex gap-6">
-                <a
-                  href="#"
+                <Link
+                  href="/faq"
                   className="text-white/60 hover:text-white transition-colors text-[10px] uppercase tracking-[0.3em] font-light"
                 >
-                  Privacy Policy
-                </a>
-                <a
-                  href="#"
+                  FAQ
+                </Link>
+                <Link
+                  href="/contact"
                   className="text-white/60 hover:text-white transition-colors text-[10px] uppercase tracking-[0.3em] font-light"
                 >
-                  Terms of Service
-                </a>
+                  Contact Us
+                </Link>
               </div>
 
             </div>

@@ -2,19 +2,19 @@ import React from 'react';
 
 const About = () => {
   return (
-    <section className="bg-neutral-50 pt-12 pb-8 px-6 md:px-16">
+    <section className="bg-neutral-50 py-16 md:py-24 px-6 md:px-16">
       <div className="max-w-7xl mx-auto">
         
         {/* Main Content - Title, Text and Image */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10 mb-12 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10 mb-8 items-center">
           
           {/* Left Side - Title and Description */}
           <div className="flex flex-col">
-            <h2 className="text-xl uppercase tracking-[0.5em] text-black font-bold mb-8 ml-2">
+            <h2 className="text-xl uppercase tracking-[0.5em] text-black font-bold mb-4 ml-2">
               About Us
             </h2>
             <p className="text-xl md:text-2xl font-light italic leading-[1.4] text-neutral-700 tracking-wide">
-              Specializing in curtains, bedding, headboards, rugs, cushions, throws, and home accessories. Great furniture doesn't just fill a room — it transforms it. With dedication to craftsmanship and detail, we create pieces that combine modern comfort with timeless beauty, bringing your vision to life with excellence and unmatched attention to detail every single time.
+              Home Furnishing is a one stop solution for all the furnishing and home décor needs. We specialize in bed-covers, cushions, cushion covers, premium designer curtains, designer rugs, roller blinds, curtains hangers, wall arts, and headboards. Our main focus is customization and we primarily serve architects who visit our showroom to decide designs based on which customization takes place and deliveries happen.
             </p>
           </div>
 
@@ -36,7 +36,7 @@ const About = () => {
             <div>
               <h3 className="text-5xl md:text-6xl font-bold mb-4 tracking-tight text-black">15+</h3>
               <p className="text-[11px] text-neutral-600 leading-relaxed uppercase tracking-[0.15em] font-light">
-                Years of expertise in designing furniture that blends artistry and practicality.
+                Years of expertise in customization and end-to-end home furnishing solutions.
               </p>
             </div>
 
@@ -44,7 +44,7 @@ const About = () => {
             <div>
               <h3 className="text-5xl md:text-6xl font-bold mb-4 tracking-tight text-black">1000+</h3>
               <p className="text-[11px] text-neutral-600 leading-relaxed uppercase tracking-[0.15em] font-light">
-                Satisfied clients who trust us to bring their vision of a perfect home to life.
+                Satisfied architects and homeowners who trust us for custom furnishing solutions.
               </p>
             </div>
 
@@ -52,7 +52,7 @@ const About = () => {
             <div>
               <h3 className="text-5xl md:text-6xl font-bold mb-4 tracking-tight text-black">2000+</h3>
               <p className="text-[11px] text-neutral-600 leading-relaxed uppercase tracking-[0.15em] font-light">
-                Unique pieces crafted, each with precision, care, and enduring quality.
+                Custom pieces crafted with precision, care, and premium materials for lasting quality.
               </p>
             </div>
 

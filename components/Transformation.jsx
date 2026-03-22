@@ -11,13 +11,13 @@ const Transformation = () => {
   };
 
   return (
-    <section className="bg-white pt-6 pb-16 px-6 md:px-16 overflow-hidden">
+    <section className="bg-white py-16 md:py-24 px-6 md:px-16 overflow-hidden">
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           
           {/* Left Side - Content matching About structure */}
           <div className="flex flex-col">
-            <h2 className="text-xl uppercase tracking-[0.5em] text-black font-bold mb-6">
+            <h2 className="text-xl uppercase tracking-[0.5em] text-black font-bold mb-4">
               Our Transform
             </h2>
             <p className="text-xl md:text-2xl font-light italic leading-[1.4] text-neutral-700 tracking-wide">

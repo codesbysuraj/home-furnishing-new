@@ -10,6 +10,9 @@ import Transformation from "@/components/Transformation";
 import Testimonial from "@/components/Testimonial";
 import Products from "@/components/Products";
 import Bento from "@/components/Bento";
+import Gallery from "@/components/Gallery";
+import OurClients from "@/components/OurClients";
+import USP from "@/components/USP";
 
 export default function Home() {
   return (
@@ -17,14 +20,17 @@ export default function Home() {
       <Navbar />
       <Hero />
       <About />
+      <USP />
       <Collection />
-      
+
       <Transformation />
       <Products/>
       <Bento/>
       <Blog />
       <Testimonial/>
+      <OurClients/>
       <FAQ />
+      <Gallery/>
       <Cta/>
       <Footer/>
     </div>

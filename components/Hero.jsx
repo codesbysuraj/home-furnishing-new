@@ -1,5 +1,6 @@
 "use client";
 import React, { useEffect, useState } from 'react';
+import Link from 'next/link';
 
 const Hero = () => {
   const [mounted, setMounted] = useState(false);
@@ -23,26 +24,26 @@ const Hero = () => {
         
         {/* USP: Exclusive Curation [cite: 97, 98] */}
         <p className="text-white/80 text-[10px] uppercase tracking-[0.7em] mb-8 font-medium">
-          Curating Designs Exclusively For You
+          HOME FURNISHING - MULUND | THANE
         </p>
-        
+
         {/* Headline [cite: 89, 162] */}
         <h1 className="text-white text-5xl md:text-7xl font-bold mb-8 tracking-tight leading-[1.1]">
-          One stop solution for all <br /> furnishing needs
+          One stop solution for all <br /> furnishing and home décor needs
         </h1>
-        
+
         {/* Specialization List [cite: 90, 112] */}
         <p className="text-white/90 text-sm md:text-base mb-12 max-w-2xl mx-auto font-light leading-relaxed tracking-wide uppercase italic">
-          Specializing in Curtains, Bedding, Headboards, Rugs, Cushions, Throws, and Home Accessories.
+          We specialize in bed-covers, cushions, premium designer curtains, designer rugs, roller blinds, curtains hangers, wall arts, and headboards.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-5 justify-center items-center">
-          <button className="bg-white text-black px-12 py-4 text-[10px] uppercase tracking-[0.3em] font-bold hover:bg-neutral-200 transition-colors w-full sm:w-auto">
+          <Link href="/contact" className="bg-white text-black px-12 py-4 text-[10px] uppercase tracking-[0.3em] font-bold hover:bg-neutral-200 transition-colors w-full sm:w-auto text-center">
             View Collections
-          </button>
-          <button className="border border-white/40 text-white px-12 py-4 text-[10px] uppercase tracking-[0.3em] font-bold hover:bg-white hover:text-black transition-all w-full sm:w-auto">
+          </Link>
+          <Link href="/about" className="border border-white/40 text-white px-12 py-4 text-[10px] uppercase tracking-[0.3em] font-bold hover:bg-white hover:text-black transition-all w-full sm:w-auto text-center">
             Client Projects
-          </button>
+          </Link>
         </div>
       </div>
 

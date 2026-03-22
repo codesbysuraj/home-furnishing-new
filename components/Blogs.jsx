@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 
 const Blog = () => {
   const posts = [
@@ -59,11 +60,11 @@ const Blog = () => {
   ];
 
   return (
-    <section className="bg-neutral-50 pt-12 pb-24 px-6 md:px-16">
+    <section className="bg-neutral-50 py-16 md:py-24 px-6 md:px-16">
       <div className="max-w-7xl mx-auto">
         
         {/* Heading Area - Matching website style */}
-        <div className="flex flex-col items-center justify-center mb-16 text-center">
+        <div className="flex flex-col items-center justify-center mb-10 text-center">
           <h2 className="text-xl uppercase tracking-[0.5em] text-black font-bold mb-4">
             Our Blogs
           </h2>
@@ -113,9 +114,9 @@ const Blog = () => {
 
                 {/* See More Button */}
                 <div className="pt-4">
-                  <button className="text-[10px] uppercase font-bold tracking-[0.3em] text-black border-b-2 border-black pb-1 group-hover:pl-2 transition-all duration-300">
+                  <Link href="/about" className="text-[10px] uppercase font-bold tracking-[0.3em] text-black border-b-2 border-black pb-1 group-hover:pl-2 transition-all duration-300">
                     See More →
-                  </button>
+                  </Link>
                 </div>
               </div>
             </div>

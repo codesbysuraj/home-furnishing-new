@@ -5,23 +5,23 @@ const Testimonial = () => {
   const col1 = [
     {
       id: 1,
-      text: "The transformation of our living space was beyond expectations. The attention to detail and quality of craftsmanship is unmatched. Every piece they created perfectly reflects our style and needs.",
-      name: "Priya Sharma",
-      role: "Homeowner, Lokhandwala",
+      text: "Excellent customization service for our home furnishing needs. The team understood our requirements perfectly and delivered quality work.",
+      name: "Dharmesh Patel",
+      role: "Architect",
       avatar: "https://i.pravatar.cc/150?img=47"
     },
     {
       id: 2,
-      text: "Best curtain customization service in Mumbai. The team was professional and delivered exactly what we wanted.",
-      name: "Rajesh Mehta",
-      role: "Interior Designer",
+      text: "Best curtain and headboard customization service in Mumbai. Professional team with attention to detail.",
+      name: "Aditya Agte",
+      role: "Aditya Agte Architects",
       avatar: "https://i.pravatar.cc/150?img=11"
     },
     {
       id: 3,
-      text: "Absolutely love the custom bedding! The Egyptian cotton quality and attention to detail are exceptional.",
-      name: "Anita Desai",
-      role: "Homeowner, Thane",
+      text: "Outstanding custom bed-covers and cushions! The quality and craftsmanship exceeded our expectations.",
+      name: "Jiness Sangvi",
+      role: "Homeowner",
       avatar: "https://i.pravatar.cc/150?img=32"
     }
   ];
@@ -30,23 +30,23 @@ const Testimonial = () => {
   const col2 = [
     {
       id: 4,
-      text: "Outstanding upholstery work! They completely restored our vintage sofa and it looks brand new.",
-      name: "Vikram Patel",
-      role: "Antique Collector",
+      text: "Their roller blinds and wall arts are of excellent quality. Premium materials and perfect installation by their team.",
+      name: "Dr. Vimal Gala",
+      role: "Doctor",
       avatar: "https://i.pravatar.cc/150?img=47"
     },
     {
       id: 5,
-      text: "The Roman blinds they installed are perfect. Sleek design, premium materials, and flawless installation. The precision and care taken throughout the entire process was impressive. Highly recommend their services!",
-      name: "Sanjay Kumar",
-      role: "Business Owner",
+      text: "Singularity Furniture works with them for all our home furnishing projects. Reliable team with quality craftsmanship.",
+      name: "Singularity Furniture",
+      role: "Furniture Company",
       avatar: "https://i.pravatar.cc/150?img=12"
     },
     {
       id: 6,
-      text: "Exceptional service and beautiful custom furniture. They truly bring your vision to life.",
-      name: "Meera Iyer",
-      role: "Homeowner, Mulund",
+      text: "Great experience with custom curtains and cushion covers. Professional service from design to delivery.",
+      name: "Himanshu Desai",
+      role: "Homeowner",
       avatar: "https://i.pravatar.cc/150?img=41"
     }
   ];
@@ -55,23 +55,23 @@ const Testimonial = () => {
   const col3 = [
     {
       id: 7,
-      text: "The custom headboard and bedding set exceeded all expectations. The fabric quality is luxurious and the craftsmanship is impeccable. Every detail was perfect, from initial consultation to final installation. A truly five-star experience!",
-      name: "Arjun Kapoor",
-      role: "Property Developer",
+      text: "Wadhwa Group recommends them for all home furnishing needs. Their customization service is excellent and they understand architect requirements perfectly.",
+      name: "Wadhwa Group",
+      role: "Real Estate Developer",
       avatar: "https://i.pravatar.cc/150?img=47"
     },
     {
       id: 8,
-      text: "Professional team with excellent workmanship. Our office furnishing looks stunning and sophisticated.",
-      name: "Neha Gupta",
-      role: "Office Manager",
+      text: "As an interior designer, I trust them for all my client projects. Quality materials and professional installation every time.",
+      name: "Asfsar Shaikh",
+      role: "Interior Designer",
       avatar: "https://i.pravatar.cc/150?img=11"
     },
     {
       id: 9,
-      text: "The mattress and cushions are incredibly comfortable. Premium quality that rivals five-star hotels.",
-      name: "Kavita Reddy",
-      role: "Homeowner, Mumbai",
+      text: "Perfect custom headboards and designer rugs for our home. The team is professional and delivers on time.",
+      name: "Sonali Parab",
+      role: "Homeowner",
       avatar: "https://i.pravatar.cc/150?img=32"
     }
   ];
@@ -115,11 +115,11 @@ const Testimonial = () => {
   );
 
   return (
-    <section className="bg-neutral-50 pt-3 pb-24 px-6 md:px-16">
+    <section className="bg-neutral-50 py-16 md:py-24 px-6 md:px-16">
       <div className="max-w-7xl mx-auto">
         
         {/* Header - Matching website style */}
-        <div className="flex flex-col items-center justify-center mb-16 text-center">
+        <div className="flex flex-col items-center justify-center mb-10 text-center">
           <h2 className="text-xl uppercase tracking-[0.5em] text-black font-bold mb-4">
             Testimonials
           </h2>

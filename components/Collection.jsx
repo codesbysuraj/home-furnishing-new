@@ -1,63 +1,64 @@
 import React from 'react';
+import Link from 'next/link';
 
 const Collection = () => {
   const products = [
-    { 
-      id: 1, 
-      name: "Designer Curtains", 
-      price: "Bespoke",
-      desc: "Custom sheer and blackout drapes as seen in our Lokhandwala projects.",
-      features: ["Premium Silk", "Blackout", "Motorized"],
-      img: "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?q=80&w=1200" 
-    },
-    { 
-      id: 2, 
-      name: "Sofa Upholstery", 
+    {
+      id: 1,
+      name: "Curtains",
       price: "Custom",
-      desc: "In-house craftsmanship for luxury sofa restoration and custom builds.",
-      features: ["Stain Proof", "High GSM", "Velvet Finish"],
-      img: "https://images.unsplash.com/photo-1540518614846-7eded433c457?q=80&w=1200" 
+      desc: "Premium curtains with custom designs tailored to your space with expert installation.",
+      features: ["Custom Design", "Premium Fabric", "Expert Installation"],
+      img: "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?q=80&w=1200"
     },
-    { 
-      id: 3, 
-      name: "Fabric Roman Blinds", 
-      price: "Tailored",
-      desc: "Precision-folded Roman shades matching the Milano Showroom aesthetic.",
-      features: ["Linen Blend", "Manual/Auto", "Minimalist"],
-      img: "https://images.unsplash.com/photo-1556912173-46c336c7fd55?q=80&w=1200" 
+    {
+      id: 2,
+      name: "Bed covers",
+      price: "Custom",
+      desc: "Luxurious bed covers crafted with premium materials for ultimate comfort and style.",
+      features: ["Premium Cotton", "Custom Patterns", "Perfect Fit"],
+      img: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?q=80&w=1200"
     },
-    { 
-      id: 4, 
-      name: "Luxury Bedding", 
-      price: "Exclusive",
-      desc: "Premium comforters, runners, and bedspreads for high-end bedrooms.",
-      features: ["Egyptian Cotton", "Custom Sets", "Hotel Style"],
-      img: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?q=80&w=1200" 
+    {
+      id: 3,
+      name: "Headboards",
+      price: "Bespoke",
+      desc: "Elegant headboards designed and crafted to complement your bedroom aesthetics.",
+      features: ["Custom Design", "Premium Upholstery", "Expert Craftsmanship"],
+      img: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200"
     },
-    { 
-      id: 5, 
-      name: "Mattresses", 
-      price: "Comfort",
-      desc: "Orthopedic memory foam and pocket spring mattresses for superior sleep.",
-      features: ["Memory Foam", "Breathable", "Spine Support"],
-      img: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?q=80&w=1200" 
+    {
+      id: 4,
+      name: "Rugs",
+      price: "Custom",
+      desc: "Beautiful rugs to enhance your living space with comfort and style.",
+      features: ["Quality Materials", "Custom Designs", "Durable Finish"],
+      img: "https://images.unsplash.com/photo-1600166898405-da9535204843?q=80&w=1200"
     },
-    { 
-      id: 6, 
-      name: "Office Furnishings", 
-      price: "Professional",
-      desc: "Functional window treatments and upholstery for modern corporate spaces.",
-      features: ["Fire Retardant", "Durable", "Sleek"],
-      img: "https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=1200" 
+    {
+      id: 5,
+      name: "Cushions",
+      price: "Custom",
+      desc: "Premium cushions designed to add comfort and style to your furniture.",
+      features: ["Premium Filling", "Designer Covers", "Custom Sizes"],
+      img: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=1200"
+    },
+    {
+      id: 6,
+      name: "Pillows",
+      price: "Custom",
+      desc: "Comfortable pillows with premium materials for the perfect night's sleep.",
+      features: ["Premium Filling", "Custom Sizes", "Soft Fabric"],
+      img: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?q=80&w=1200"
     },
   ];
 
   return (
-    <section className="bg-white pt-12 pb-24 px-6 md:px-16">
+    <section className="bg-white py-16 md:py-24 px-6 md:px-16">
       <div className="max-w-7xl mx-auto">
         
         {/* Section Heading */}
-        <div className="flex flex-col items-center justify-center mb-16 text-center">
+        <div className="flex flex-col items-center justify-center mb-8 text-center">
           <div className="flex flex-col items-center">
             <h2 className="text-xl uppercase tracking-[0.5em] text-black font-bold mb-4">
               Our Products
@@ -114,9 +115,9 @@ const Collection = () => {
                         ))}
                     </div>
 
-                    <button className="w-full py-4 border border-white text-white text-[10px] font-bold uppercase tracking-[0.3em] hover:bg-white hover:text-black transition-all duration-300">
+                    <Link href="/contact" className="w-full py-4 border border-white text-white text-[10px] font-bold uppercase tracking-[0.3em] hover:bg-white hover:text-black transition-all duration-300 text-center block">
                         Inquire Now
-                    </button>
+                    </Link>
                 </div>
               </div>
             </div>

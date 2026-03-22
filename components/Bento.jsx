@@ -2,11 +2,11 @@ import React from 'react';
 
 const BentoCategories = () => {
   return (
-    <section className="bg-white pb-24 px-6 md:px-16">
+    <section className="bg-white py-16 md:py-24 px-6 md:px-16">
       <div className="max-w-[1200px] mx-auto">
         
         {/* Header Section */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-10">
           <h2 className="text-xl uppercase tracking-[0.5em] text-black font-bold mb-4">
             Our Collections
           </h2>

@@ -21,19 +21,16 @@ const Navbar = () => {
         {/* Brand: Adorn Furnishing Studio [cite: 171, 172] */}
         <Link href="/" className="group">
           <div className={`flex flex-col transition-colors ${isScrolled ? 'text-black' : 'text-white'}`}>
-            <span className="text-2xl font-bold tracking-tighter leading-none uppercase">Adorn</span>
-            <span className="text-[10px] uppercase tracking-[0.4em] font-light opacity-80">
-              Furnishing Studio
-            </span>
+            <span className="text-2xl font-bold tracking-tighter leading-none uppercase">Home Furnishing</span>
           </div>
         </Link>
 
         {/* Links: Home, About, FAQ, Contact */}
         <div className="hidden md:flex space-x-10 items-center">
           {['Home', 'About', 'FAQ', 'Contact'].map((item) => (
-            <Link 
-              key={item} 
-              href={`/${item.toLowerCase()}`}
+            <Link
+              key={item}
+              href={item === 'Home' ? '/' : `/${item.toLowerCase()}`}
               className={`text-[11px] uppercase tracking-[0.25em] font-semibold hover:opacity-50 transition-opacity ${
                 isScrolled ? 'text-black' : 'text-white'
               }`}

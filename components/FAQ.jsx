@@ -52,11 +52,11 @@ const FAQ = () => {
   };
 
   return (
-    <section className="bg-white pt-12 pb-24 px-6 md:px-16">
+    <section className="bg-white py-16 md:py-24 px-6 md:px-16">
       <div className="max-w-7xl mx-auto">
 
         {/* Section Heading - Matching Collection style */}
-        <div className="flex flex-col items-center justify-center mb-16 text-center">
+        <div className="flex flex-col items-center justify-center mb-10 text-center">
           <div className="flex flex-col items-center">
             <h2 className="text-xl uppercase tracking-[0.5em] text-black font-bold mb-4">
               Our Products
