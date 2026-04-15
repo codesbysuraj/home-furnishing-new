@@ -53,7 +53,7 @@ const ProductShowcase = () => {
       category: "Rugs",
       title: "Designer Rugs",
       image:
-        "https://images.unsplash.com/photo-1600166898405-da9535204843?q=80&w=600&auto=format&fit=crop",
+        "https://res.cloudinary.com/dmlo81dcw/image/upload/v1776263858/f7453b0b-e6e3-46dc-b545-1c4a12a4783c.png",
       colors: ["#78350F", "#F59E0B"],
     },
   ];
@@ -81,7 +81,7 @@ const ProductShowcase = () => {
       category: "Wall arts",
       title: "Custom Wall Arts",
       image:
-        "https://images.unsplash.com/photo-1600166898405-da9535204843?q=80&w=600&auto=format&fit=crop",
+        "https://res.cloudinary.com/dmlo81dcw/image/upload/v1775475894/IMG_2145_xirax1.jpg",
       colors: ["#DC2626", "#F59E0B", "#10B981"],
     },
     {
@@ -89,7 +89,7 @@ const ProductShowcase = () => {
       category: "Headboard",
       title: "Luxury Headboards",
       image:
-        "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=600&auto=format&fit=crop",
+        "https://res.cloudinary.com/dmlo81dcw/image/upload/v1776263003/image-Picsart-AiImageEnhancer_27_soeejl.png",
       colors: ["#111827", "#F3F4F6"],
     },
     {
@@ -97,7 +97,7 @@ const ProductShowcase = () => {
       category: "Bed-covers",
       title: "Custom Bed-covers",
       image:
-        "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?q=80&w=600&auto=format&fit=crop",
+        "https://res.cloudinary.com/dmlo81dcw/image/upload/v1776263493/025b1f37-f9a5-437f-bbf0-afce80a8b684.png",
       colors: ["#1F2937", "#4B5563"],
     },
     {
@@ -105,7 +105,7 @@ const ProductShowcase = () => {
       category: "Cushions",
       title: "Premium Cushions",
       image:
-        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=600&auto=format&fit=crop",
+        "https://res.cloudinary.com/dmlo81dcw/image/upload/v1775475890/IMG_2130_jsnzvg.jpg",
       colors: ["#DBEAFE", "#EFF6FF"],
     },
   ];
@@ -117,7 +117,7 @@ const ProductShowcase = () => {
       category: "Curtains",
       title: "Premium Designer Curtains",
       image:
-        "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?q=80&w=600&auto=format&fit=crop",
+        "https://res.cloudinary.com/dmlo81dcw/image/upload/v1776263103/467f97e1-081b-496f-9083-61da103e0fcb.png",
       colors: ["#1F2937", "#6B7280", "#D1D5DB"],
     },
     {
@@ -125,7 +125,7 @@ const ProductShowcase = () => {
       category: "Rugs",
       title: "Luxury Designer Rugs",
       image:
-        "https://images.unsplash.com/photo-1600166898405-da9535204843?q=80&w=600&auto=format&fit=crop",
+        "https://res.cloudinary.com/dmlo81dcw/image/upload/v1776263677/48b5e045-ceda-4266-b492-457e5d39e65f.png",
       colors: ["#FFFFFF", "#F3F4F6"],
     },
     {
@@ -141,7 +141,7 @@ const ProductShowcase = () => {
       category: "Wall arts",
       title: "Premium Wall Arts",
       image:
-        "https://images.unsplash.com/photo-1600166898405-da9535204843?q=80&w=600&auto=format&fit=crop",
+        "https://res.cloudinary.com/dmlo81dcw/image/upload/v1775475894/IMG_2151_cjg83a.jpg",
       colors: ["#FCD34D", "#F59E0B"],
     },
     {
@@ -157,7 +157,7 @@ const ProductShowcase = () => {
       category: "Cushion covers",
       title: "Premium Cushion Covers",
       image:
-        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=600&auto=format&fit=crop",
+        "https://res.cloudinary.com/dmlo81dcw/image/upload/v1775475888/IMG_2124_fd8qt2.jpg",
       colors: ["#374151", "#6B7280", "#9CA3AF"],
     },
   ];

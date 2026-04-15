@@ -17,7 +17,7 @@ const Collection = () => {
       price: "Custom",
       desc: "Luxurious bed covers crafted with premium materials for ultimate comfort and style.",
       features: ["Premium Cotton", "Custom Patterns", "Perfect Fit"],
-      img: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?q=80&w=1200",
+      img: "https://res.cloudinary.com/dmlo81dcw/image/upload/v1776265185/image-Picsart-AiImageEnhancer_28_h1cdlr.png",
     },
     {
       id: 3,

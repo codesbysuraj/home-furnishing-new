@@ -18,7 +18,7 @@ const Gallery = () => {
       originalPrice: 18000,
       discount: 17,
       image:
-        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=2058&auto=format&fit=crop",
+        "https://res.cloudinary.com/dmlo81dcw/image/upload/v1776264080/b75ab7f1-159f-411b-93fc-e902ccf4b160.png",
     },
     {
       id: 2,
@@ -42,7 +42,7 @@ const Gallery = () => {
       originalPrice: 14000,
       discount: 14,
       image:
-        "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?q=80&w=2070&auto=format&fit=crop",
+        "https://res.cloudinary.com/dmlo81dcw/image/upload/v1776264456/626aa556-f68e-4fda-a865-ca194e530c32.png",
     },
     {
       id: 4,
@@ -54,7 +54,7 @@ const Gallery = () => {
       originalPrice: 30000,
       discount: 17,
       image:
-        "https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?q=80&w=2070&auto=format&fit=crop",
+        "https://res.cloudinary.com/dmlo81dcw/image/upload/v1776264523/4acb11f7-a0b6-464e-950b-f739293c91df.png",
     },
     {
       id: 5,
@@ -66,7 +66,7 @@ const Gallery = () => {
       originalPrice: 5500,
       discount: 18,
       image:
-        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=2058&auto=format&fit=crop",
+        "https://res.cloudinary.com/dmlo81dcw/image/upload/v1775475897/IMG_2113_edited_sfzlaj.jpg",
     },
     {
       id: 6,
@@ -102,7 +102,7 @@ const Gallery = () => {
       originalPrice: 4000,
       discount: 13,
       image:
-        "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000&auto=format&fit=crop",
+        "https://res.cloudinary.com/dmlo81dcw/image/upload/v1775475895/IMG_2146_biobpt.jpg",
     },
     {
       id: 9,
@@ -114,7 +114,7 @@ const Gallery = () => {
       originalPrice: 6500,
       discount: 15,
       image:
-        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=2058&auto=format&fit=crop",
+        "https://res.cloudinary.com/dmlo81dcw/image/upload/v1776264768/1106dc11-4318-42aa-b7bc-2f9de5e12a51.png",
     },
     {
       id: 10,
