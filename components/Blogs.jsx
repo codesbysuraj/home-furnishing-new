@@ -10,7 +10,7 @@ const Blog = () => {
       title: "The Art of Selecting Perfect Curtain Fabric",
       desc: "Discover how textures and light filtration can completely change the mood of your living space.",
       fullDesc: "From sheer elegance to blackout functionality, choosing the right curtain fabric transforms your interior. Learn about premium silk, linen blends, and modern motorized options that combine style with practicality.",
-      img: "https://res.cloudinary.com/dmlo81dcw/image/upload/v1775584867/79499a5a-8864-45b3-a752-b145945ee1d4.png"
+      img: "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?q=80&w=800"
     },
     {
       id: 2,
@@ -19,7 +19,7 @@ const Blog = () => {
       title: "Why In-house Upholstery Beats Ready-made",
       desc: "Explore the benefits of tailored cushioning and hand-stitched details for long-lasting comfort.",
       fullDesc: "Our skilled artisans bring decades of experience to every piece. Custom upholstery ensures perfect fit, superior materials, and personalized design that reflects your unique style and needs.",
-      img: "https://res.cloudinary.com/dmlo81dcw/image/upload/v1775586728/image-Picsart-AiImageEnhancer_25_movtfx.png"
+      img: "https://images.unsplash.com/photo-1540518614846-7eded433c457?q=80&w=800"
     },
     {
       id: 3,
@@ -37,7 +37,7 @@ const Blog = () => {
       title: "Creating Hotel-Style Bedding at Home",
       desc: "Premium Egyptian cotton and custom sets that rival five-star accommodations.",
       fullDesc: "Experience ultimate comfort with our exclusive bedding collections. High thread counts, breathable fabrics, and meticulous craftsmanship ensure every night feels like a luxury hotel stay.",
-      img: "https://res.cloudinary.com/dmlo81dcw/image/upload/v1775586268/image-Picsart-AiImageEnhancer_24_jzqevq.png"
+      img: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?q=80&w=800"
     },
     {
       id: 5,
@@ -55,7 +55,7 @@ const Blog = () => {
       title: "Office Furnishing for Modern Workspaces",
       desc: "Professional window treatments and durable upholstery for corporate environments.",
       fullDesc: "Elevate your office aesthetic with fire-retardant fabrics and sleek designs. Our commercial solutions balance functionality, safety, and contemporary style for productive work environments.",
-      img: "https://res.cloudinary.com/dmlo81dcw/image/upload/v1775585600/image-Picsart-AiImageEnhancer_23_ktzlwo.png"
+      img: "https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=800"
     }
   ];
 

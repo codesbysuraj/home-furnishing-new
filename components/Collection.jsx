@@ -106,9 +106,9 @@ const Collection = () => {
 
                   {/* Feature Tags */}
                   <div className="flex flex-wrap gap-2 mb-6">
-                    {product.features.map((feature, i) => (
+                    {product.features.map((feature) => (
                       <span
-                        key={i}
+                        key={feature}
                         className="text-[9px] uppercase tracking-widest border border-white/20 px-3 py-1 bg-white/10"
                       >
                         {feature}

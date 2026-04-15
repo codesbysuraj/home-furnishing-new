@@ -30,7 +30,6 @@ const BentoCategories = () => {
             />
             {/* Overlay */}
             <div className="absolute inset-0 bg-gradient-to-t from-white/60 via-white/30 to-transparent"></div>
-
             <div className="relative z-10 text-center lg:text-left">
               <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-gray-400 mb-3 block">
                 Living Spaces
